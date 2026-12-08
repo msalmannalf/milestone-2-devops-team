@@ -1,0 +1,7 @@
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.30.224.216/20 fe80::215:5dff:fe51:c3b0/64 
+veth-host@if3    UP             10.200.1.1/24 fe80::24a8:9fff:fed5:54a2/64 
+
+default via 172.30.224.1 dev eth0 proto kernel 
+10.200.1.0/24 dev veth-host proto kernel scope link src 10.200.1.1 
+172.30.224.0/20 dev eth0 proto kernel scope link src 172.30.224.216 
