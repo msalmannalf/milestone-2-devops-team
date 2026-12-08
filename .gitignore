@@ -1,3 +1,5 @@
 .env
 *.log
 *.swp
+__pycache__/
+*.pyc
