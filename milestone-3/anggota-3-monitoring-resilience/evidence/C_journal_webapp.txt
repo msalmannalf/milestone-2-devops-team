@@ -1,0 +1,50 @@
+Dec 03 04:38:28 msalmann python3[9238]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:38:28 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:38:28 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:38:34 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1356.
+Dec 03 04:38:34 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:38:34 msalmann python3[9242]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:38:34 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:38:34 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:38:39 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1357.
+Dec 03 04:38:39 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:38:39 msalmann python3[9246]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:38:39 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:38:39 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:38:44 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1358.
+Dec 03 04:38:44 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:38:44 msalmann python3[9250]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:38:44 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:38:44 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:38:49 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1359.
+Dec 03 04:38:49 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:38:49 msalmann python3[9254]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:38:49 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:38:49 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:38:55 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1360.
+Dec 03 04:38:55 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:38:55 msalmann python3[9258]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:38:55 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:38:55 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:39:00 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1361.
+Dec 03 04:39:00 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:39:00 msalmann python3[9263]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:39:00 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:39:00 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:39:05 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1362.
+Dec 03 04:39:05 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:39:05 msalmann python3[9351]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:39:05 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:39:05 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:39:10 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1363.
+Dec 03 04:39:10 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:39:10 msalmann python3[9355]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:39:10 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:39:10 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:39:16 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1364.
+Dec 03 04:39:16 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 04:39:16 msalmann python3[9359]: /usr/bin/python3: can't open file '/var/www/webapp/app.py': [Errno 2] No such file or directory
+Dec 03 04:39:16 msalmann systemd[1]: webapp.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Dec 03 04:39:16 msalmann systemd[1]: webapp.service: Failed with result 'exit-code'.
+Dec 03 04:39:16 msalmann systemd[1]: Stopped webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 05:38:01 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.

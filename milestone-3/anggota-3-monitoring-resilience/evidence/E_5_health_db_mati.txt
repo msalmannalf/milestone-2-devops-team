@@ -1,0 +1,7 @@
+=== MEMULAI HEALTH CHECK OTOMATIS ===
+[PASS] Nginx Gateway merespons
+[PASS] Backend webapp.service aktif
+[FAIL] MariaDB merespons
+[PASS] Swap digunakan 0 KB (< 500000 KB)
+=== HEALTH CHECK MENEMUKAN MASALAH ===
+Exit code: 1

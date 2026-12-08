@@ -1,0 +1,1 @@
+Dec 02 19:51:04 noew asus[4794]: [SECURITY ALERT] Perubahan file konfigurasi terdeteksi (uji demo)

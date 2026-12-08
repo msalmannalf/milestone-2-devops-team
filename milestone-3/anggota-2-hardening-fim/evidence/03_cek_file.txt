@@ -1,0 +1,5 @@
+ADA: /etc/passwd
+ADA: /etc/shadow
+TIDAK ADA: /etc/ssh/sshd_config
+ADA: /etc/nginx/nginx.conf
+TIDAK ADA: /etc/systemd/system/webapp.service

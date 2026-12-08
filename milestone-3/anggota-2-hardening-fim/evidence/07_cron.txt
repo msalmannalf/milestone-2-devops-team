@@ -1,0 +1,19 @@
+== /etc/cron.d/uk5-fim ==
+0 * * * * root /usr/local/sbin/check_integrity.sh
+
+● cron.service - Regular background program processing daemon
+     Loaded: loaded (/usr/lib/systemd/system/cron.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-02 19:32:32 WIB; 16min ago
+ Invocation: 19e1feb46940424b9ef7eee13b8e45fe
+       Docs: man:cron(8)
+   Main PID: 122 (cron)
+      Tasks: 1 (limit: 9061)
+     Memory: 732K (peak: 2M)
+        CPU: 19ms
+     CGroup: /system.slice/cron.service
+             └─122 /usr/sbin/cron -f -P
+
+Dec 02 19:32:32 noew systemd[1]: Started cron.service - Regular background program processing daemon.
+Dec 02 19:32:32 noew (cron)[122]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 02 19:32:32 noew cron[122]: (CRON) INFO (pidfile fd = 3)
+Dec 02 19:32:32 noew cron[122]: (CRON) INFO (Running @reboot jobs)
