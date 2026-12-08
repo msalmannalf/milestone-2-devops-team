@@ -1,0 +1,8 @@
+inactive
+Failed to stop mariadb.service: Unit mariadb.service not loaded.
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (7) Failed to connect to 192.168.110.173 port 80 after 1 ms: Could not connect to server
+Failed to start mariadb.service: Unit mariadb.service not found.
+inactive

@@ -1,0 +1,31 @@
+Dec 02 17:39:42 msalmann nginx[248]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 17:39:43 msalmann nginx[248]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 17:39:43 msalmann nginx[248]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 17:39:43 msalmann nginx[248]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 17:39:43 msalmann nginx[248]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 17:39:44 msalmann nginx[248]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 17:39:44 msalmann nginx[248]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 17:39:44 msalmann nginx[248]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 17:39:44 msalmann nginx[248]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 17:39:45 msalmann nginx[248]: nginx: [emerg] still could not bind()
+Dec 02 17:39:45 msalmann systemd[1]: nginx.service: Control process exited, code=exited, status=1/FAILURE
+Dec 02 17:39:45 msalmann systemd[1]: nginx.service: Failed with result 'exit-code'.
+Dec 02 17:39:45 msalmann systemd[1]: Failed to start nginx.service - A high performance web server and a reverse proxy server.
+-- Boot 73809d3c5747404c9e70a85a6fd4d2c9 --
+Dec 02 22:34:31 msalmann systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 02 22:34:31 msalmann nginx[286]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 22:34:31 msalmann nginx[286]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 22:34:32 msalmann nginx[286]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 22:34:32 msalmann nginx[286]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 22:34:32 msalmann nginx[286]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 22:34:32 msalmann nginx[286]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 22:34:33 msalmann nginx[286]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 22:34:33 msalmann nginx[286]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 22:34:33 msalmann nginx[286]: nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+Dec 02 22:34:33 msalmann nginx[286]: nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+Dec 02 22:34:34 msalmann nginx[286]: nginx: [emerg] still could not bind()
+Dec 02 22:34:34 msalmann systemd[1]: nginx.service: Control process exited, code=exited, status=1/FAILURE
+Dec 02 22:34:34 msalmann systemd[1]: nginx.service: Failed with result 'exit-code'.
+Dec 02 22:34:34 msalmann systemd[1]: Failed to start nginx.service - A high performance web server and a reverse proxy server.
+Dec 02 22:35:40 msalmann systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 02 22:35:40 msalmann systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.

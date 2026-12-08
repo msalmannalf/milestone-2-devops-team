@@ -1,0 +1,8 @@
+=== MEMULAI HEALTH CHECK OTOMATIS ===
+[PASS] Nginx Gateway merespons
+[PASS] Backend webapp.service aktif
+mysqld is alive
+[PASS] MariaDB merespons
+[PASS] Swap digunakan 0 KB (< 500000 KB)
+=== HEALTH CHECK LULUS ===
+Exit code: 0

@@ -1,0 +1,3 @@
+/etc/passwd: OK
+/etc/shadow: OK
+/etc/nginx/nginx.conf: OK

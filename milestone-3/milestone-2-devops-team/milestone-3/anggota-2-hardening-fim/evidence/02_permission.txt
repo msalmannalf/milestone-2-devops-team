@@ -1,0 +1,5 @@
+600 /etc/shadow
+600 /etc/gshadow
+644 /etc/passwd
+644 /etc/group
+440 /etc/sudoers

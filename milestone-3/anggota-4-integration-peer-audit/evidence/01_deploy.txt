@@ -1,0 +1,10 @@
+2026-12-08T22:12:58+07:00
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04 LTS
+Release:	26.04
+Codename:	resolute
+[ERROR] File .env tidak ditemukan! Salin dari env.example.
+
+real	0m0.052s
+user	0m0.008s
+sys	0m0.011s

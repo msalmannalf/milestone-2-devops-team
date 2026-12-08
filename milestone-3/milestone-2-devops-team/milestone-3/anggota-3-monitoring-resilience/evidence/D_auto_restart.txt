@@ -1,0 +1,18 @@
+=== Uji crash 2026-12-03T06:13:31+07:00 ===
+PID lama: 11591  PID baru: 11674
+Waktu pemulihan: 5.6 detik
+Restart=always
+RestartUSec=5s
+NRestarts=2
+Dec 03 06:11:56 msalmann systemd[1]: Stopping webapp.service - Enterprise Multi-Tier Backend Application Service...
+Dec 03 06:11:57 msalmann systemd[1]: webapp.service: Deactivated successfully.
+Dec 03 06:11:57 msalmann systemd[1]: Stopped webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 06:12:41 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 06:13:08 msalmann systemd[1]: webapp.service: Main process exited, code=killed, status=9/KILL
+Dec 03 06:13:08 msalmann systemd[1]: webapp.service: Failed with result 'signal'.
+Dec 03 06:13:13 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 1.
+Dec 03 06:13:13 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.
+Dec 03 06:13:16 msalmann systemd[1]: webapp.service: Main process exited, code=killed, status=9/KILL
+Dec 03 06:13:16 msalmann systemd[1]: webapp.service: Failed with result 'signal'.
+Dec 03 06:13:21 msalmann systemd[1]: webapp.service: Scheduled restart job, restart counter is at 2.
+Dec 03 06:13:21 msalmann systemd[1]: Started webapp.service - Enterprise Multi-Tier Backend Application Service.

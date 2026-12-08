@@ -1,3 +1,12 @@
-2026-12-08T20:06:22+07:00
+2026-12-08T22:11:47+07:00
+ Static hostname: DESKTOP-9FMA5TO
+       Icon name: computer-container
+         Chassis: container ☐
+      Machine ID: e8f35ca33f4141dba7990c33a58c7e54
+         Boot ID: c5daa24776514a759abe32f2d66002d3
+  Virtualization: wsl
+Operating System: Ubuntu 26.04 LTS
+          Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+    Architecture: x86-64
 lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
-eth0             UP             192.168.110.173/20 fe80::215:5dff:fe4c:9425/64 
+eth0             UP             192.168.110.173/20 fe80::215:5dff:fe4c:9e99/64 

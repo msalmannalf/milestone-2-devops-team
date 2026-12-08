@@ -1,0 +1,6 @@
+/etc/mysql/mariadb.conf.d/60-galera.cnf:19:#bind-address = 0.0.0.0
+/etc/mysql/mariadb.conf.d/50-server.cnf:27:bind-address = 127.0.0.1
+/etc/mysql/mariadb.conf.d/50-server.cnfmb:27:bind-address = 127.0.0.1
+/etc/mysql/mariadb.conf.d/50-server.cnf.bak:27:bind-address = 127.0.0.1
+---
+LISTEN 0      80          127.0.0.1:3306      0.0.0.0:*    users:(("mariadbd",pid=1103,fd=28))     
