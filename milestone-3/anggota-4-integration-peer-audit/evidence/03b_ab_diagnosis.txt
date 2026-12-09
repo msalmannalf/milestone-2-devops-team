@@ -1,0 +1,23 @@
+--- server aplikasi ---
+5:from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+38:    ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
+--- jumlah 504 di access.log ---
+29
+--- contoh 504 ---
+172.30.224.216 - - [09/Dec/2026:08:14:30 +0700] "GET /health HTTP/1.0" 504 176 "-" "ApacheBench/2.3"
+172.30.224.216 - - [09/Dec/2026:08:14:30 +0700] "GET /health HTTP/1.0" 504 176 "-" "ApacheBench/2.3"
+172.30.224.216 - - [09/Dec/2026:08:14:30 +0700] "GET /health HTTP/1.0" 504 176 "-" "ApacheBench/2.3"
+--- jumlah upstream timed out ---
+29
+--- konfigurasi timeout proxy ---
+6:        proxy_pass http://127.0.0.1:8000;
+7:        proxy_set_header Host $host;
+8:        proxy_set_header X-Real-IP $remote_addr;
+9:        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+10:        proxy_set_header X-Forwarded-Proto $scheme;
+13:        proxy_connect_timeout 5s;
+14:        proxy_send_timeout 60s;
+15:        proxy_read_timeout 60s;
+--- antrean listen port 8000 ---
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      5          127.0.0.1:8000      0.0.0.0:*          

@@ -1,0 +1,7 @@
+=== Uji ulang dengan RestartSec=1 2026-12-09T11:27:44+07:00 ===
+Restart=always
+RestartUSec=1s
+PID lama: 371
+PID baru: 638
+Waktu pemulihan: 1.1 detik
+active

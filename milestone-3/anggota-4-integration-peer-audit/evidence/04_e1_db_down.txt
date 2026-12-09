@@ -1,8 +1,29 @@
-inactive
-Failed to stop mariadb.service: Unit mariadb.service not loaded.
-  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
-                                 Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0
-curl: (7) Failed to connect to 192.168.110.173 port 80 after 1 ms: Could not connect to server
-Failed to start mariadb.service: Unit mariadb.service not found.
-inactive
+--- sebelum ---
+active
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 09 Dec 2026 01:18:18 GMT
+Content-Type: application/json
+Content-Length: 16
+Connection: keep-alive
+
+{"status": "ok"}
+--- stop mariadb ---
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 09 Dec 2026 01:18:19 GMT
+Content-Type: application/json
+Content-Length: 16
+Connection: keep-alive
+
+{"status": "ok"}
+--- start mariadb ---
+active
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 09 Dec 2026 01:18:23 GMT
+Content-Type: application/json
+Content-Length: 16
+Connection: keep-alive
+
+{"status": "ok"}

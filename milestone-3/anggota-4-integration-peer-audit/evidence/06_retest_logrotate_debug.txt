@@ -1,0 +1,139 @@
+warning: logrotate in debug mode does nothing except printing debug messages!  Consider using verbose mode (-v) instead if this is not what you want.
+
+reading config file /etc/logrotate.d/stack
+Reading state from file: /var/lib/logrotate/status
+Allocating hash table for state file, size 64 entries
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+
+Handling 2 logs
+
+rotating pattern: /var/log/webapp/*.log after 1 days empty log files are not rotated, (30 rotations), old logs are removed
+considering log /var/log/webapp/app.log
+Creating new state
+  Now: 2026-12-09 06:51
+  Last rotated at 2026-12-09 06:00
+  log does not need rotating (log has already been rotated)
+
+rotating pattern: /var/log/nginx/*.log after 1 days empty log files are not rotated, (30 rotations), old logs are removed
+considering log /var/log/nginx/access.log
+  Now: 2026-12-09 06:51
+  Last rotated at 2026-12-02 23:02
+  log needs rotating
+considering log /var/log/nginx/error.log
+  Now: 2026-12-09 06:51
+  Last rotated at 2026-12-02 23:02
+  log needs rotating
+rotating log /var/log/nginx/access.log, log->rotateCount is 30
+dateext suffix '-20261209'
+glob pattern '-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'
+compressing log with: /bin/gzip
+renaming /var/log/nginx/access.log.30.gz to /var/log/nginx/access.log.31.gz (rotatecount 30, logstart 1, i 30), 
+renaming /var/log/nginx/access.log.29.gz to /var/log/nginx/access.log.30.gz (rotatecount 30, logstart 1, i 29), 
+renaming /var/log/nginx/access.log.28.gz to /var/log/nginx/access.log.29.gz (rotatecount 30, logstart 1, i 28), 
+renaming /var/log/nginx/access.log.27.gz to /var/log/nginx/access.log.28.gz (rotatecount 30, logstart 1, i 27), 
+renaming /var/log/nginx/access.log.26.gz to /var/log/nginx/access.log.27.gz (rotatecount 30, logstart 1, i 26), 
+renaming /var/log/nginx/access.log.25.gz to /var/log/nginx/access.log.26.gz (rotatecount 30, logstart 1, i 25), 
+renaming /var/log/nginx/access.log.24.gz to /var/log/nginx/access.log.25.gz (rotatecount 30, logstart 1, i 24), 
+renaming /var/log/nginx/access.log.23.gz to /var/log/nginx/access.log.24.gz (rotatecount 30, logstart 1, i 23), 
+renaming /var/log/nginx/access.log.22.gz to /var/log/nginx/access.log.23.gz (rotatecount 30, logstart 1, i 22), 
+renaming /var/log/nginx/access.log.21.gz to /var/log/nginx/access.log.22.gz (rotatecount 30, logstart 1, i 21), 
+renaming /var/log/nginx/access.log.20.gz to /var/log/nginx/access.log.21.gz (rotatecount 30, logstart 1, i 20), 
+renaming /var/log/nginx/access.log.19.gz to /var/log/nginx/access.log.20.gz (rotatecount 30, logstart 1, i 19), 
+renaming /var/log/nginx/access.log.18.gz to /var/log/nginx/access.log.19.gz (rotatecount 30, logstart 1, i 18), 
+renaming /var/log/nginx/access.log.17.gz to /var/log/nginx/access.log.18.gz (rotatecount 30, logstart 1, i 17), 
+renaming /var/log/nginx/access.log.16.gz to /var/log/nginx/access.log.17.gz (rotatecount 30, logstart 1, i 16), 
+renaming /var/log/nginx/access.log.15.gz to /var/log/nginx/access.log.16.gz (rotatecount 30, logstart 1, i 15), 
+renaming /var/log/nginx/access.log.14.gz to /var/log/nginx/access.log.15.gz (rotatecount 30, logstart 1, i 14), 
+renaming /var/log/nginx/access.log.13.gz to /var/log/nginx/access.log.14.gz (rotatecount 30, logstart 1, i 13), 
+renaming /var/log/nginx/access.log.12.gz to /var/log/nginx/access.log.13.gz (rotatecount 30, logstart 1, i 12), 
+renaming /var/log/nginx/access.log.11.gz to /var/log/nginx/access.log.12.gz (rotatecount 30, logstart 1, i 11), 
+renaming /var/log/nginx/access.log.10.gz to /var/log/nginx/access.log.11.gz (rotatecount 30, logstart 1, i 10), 
+renaming /var/log/nginx/access.log.9.gz to /var/log/nginx/access.log.10.gz (rotatecount 30, logstart 1, i 9), 
+renaming /var/log/nginx/access.log.8.gz to /var/log/nginx/access.log.9.gz (rotatecount 30, logstart 1, i 8), 
+renaming /var/log/nginx/access.log.7.gz to /var/log/nginx/access.log.8.gz (rotatecount 30, logstart 1, i 7), 
+renaming /var/log/nginx/access.log.6.gz to /var/log/nginx/access.log.7.gz (rotatecount 30, logstart 1, i 6), 
+renaming /var/log/nginx/access.log.5.gz to /var/log/nginx/access.log.6.gz (rotatecount 30, logstart 1, i 5), 
+renaming /var/log/nginx/access.log.4.gz to /var/log/nginx/access.log.5.gz (rotatecount 30, logstart 1, i 4), 
+renaming /var/log/nginx/access.log.3.gz to /var/log/nginx/access.log.4.gz (rotatecount 30, logstart 1, i 3), 
+renaming /var/log/nginx/access.log.2.gz to /var/log/nginx/access.log.3.gz (rotatecount 30, logstart 1, i 2), 
+renaming /var/log/nginx/access.log.1.gz to /var/log/nginx/access.log.2.gz (rotatecount 30, logstart 1, i 1), 
+log /var/log/nginx/access.log.31.gz doesn't exist -- won't try to dispose of it
+rotating log /var/log/nginx/error.log, log->rotateCount is 30
+dateext suffix '-20261209'
+glob pattern '-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'
+compressing log with: /bin/gzip
+renaming /var/log/nginx/error.log.30.gz to /var/log/nginx/error.log.31.gz (rotatecount 30, logstart 1, i 30), 
+renaming /var/log/nginx/error.log.29.gz to /var/log/nginx/error.log.30.gz (rotatecount 30, logstart 1, i 29), 
+renaming /var/log/nginx/error.log.28.gz to /var/log/nginx/error.log.29.gz (rotatecount 30, logstart 1, i 28), 
+renaming /var/log/nginx/error.log.27.gz to /var/log/nginx/error.log.28.gz (rotatecount 30, logstart 1, i 27), 
+renaming /var/log/nginx/error.log.26.gz to /var/log/nginx/error.log.27.gz (rotatecount 30, logstart 1, i 26), 
+renaming /var/log/nginx/error.log.25.gz to /var/log/nginx/error.log.26.gz (rotatecount 30, logstart 1, i 25), 
+renaming /var/log/nginx/error.log.24.gz to /var/log/nginx/error.log.25.gz (rotatecount 30, logstart 1, i 24), 
+renaming /var/log/nginx/error.log.23.gz to /var/log/nginx/error.log.24.gz (rotatecount 30, logstart 1, i 23), 
+renaming /var/log/nginx/error.log.22.gz to /var/log/nginx/error.log.23.gz (rotatecount 30, logstart 1, i 22), 
+renaming /var/log/nginx/error.log.21.gz to /var/log/nginx/error.log.22.gz (rotatecount 30, logstart 1, i 21), 
+renaming /var/log/nginx/error.log.20.gz to /var/log/nginx/error.log.21.gz (rotatecount 30, logstart 1, i 20), 
+renaming /var/log/nginx/error.log.19.gz to /var/log/nginx/error.log.20.gz (rotatecount 30, logstart 1, i 19), 
+renaming /var/log/nginx/error.log.18.gz to /var/log/nginx/error.log.19.gz (rotatecount 30, logstart 1, i 18), 
+renaming /var/log/nginx/error.log.17.gz to /var/log/nginx/error.log.18.gz (rotatecount 30, logstart 1, i 17), 
+renaming /var/log/nginx/error.log.16.gz to /var/log/nginx/error.log.17.gz (rotatecount 30, logstart 1, i 16), 
+renaming /var/log/nginx/error.log.15.gz to /var/log/nginx/error.log.16.gz (rotatecount 30, logstart 1, i 15), 
+renaming /var/log/nginx/error.log.14.gz to /var/log/nginx/error.log.15.gz (rotatecount 30, logstart 1, i 14), 
+renaming /var/log/nginx/error.log.13.gz to /var/log/nginx/error.log.14.gz (rotatecount 30, logstart 1, i 13), 
+renaming /var/log/nginx/error.log.12.gz to /var/log/nginx/error.log.13.gz (rotatecount 30, logstart 1, i 12), 
+renaming /var/log/nginx/error.log.11.gz to /var/log/nginx/error.log.12.gz (rotatecount 30, logstart 1, i 11), 
+renaming /var/log/nginx/error.log.10.gz to /var/log/nginx/error.log.11.gz (rotatecount 30, logstart 1, i 10), 
+renaming /var/log/nginx/error.log.9.gz to /var/log/nginx/error.log.10.gz (rotatecount 30, logstart 1, i 9), 
+renaming /var/log/nginx/error.log.8.gz to /var/log/nginx/error.log.9.gz (rotatecount 30, logstart 1, i 8), 
+renaming /var/log/nginx/error.log.7.gz to /var/log/nginx/error.log.8.gz (rotatecount 30, logstart 1, i 7), 
+renaming /var/log/nginx/error.log.6.gz to /var/log/nginx/error.log.7.gz (rotatecount 30, logstart 1, i 6), 
+renaming /var/log/nginx/error.log.5.gz to /var/log/nginx/error.log.6.gz (rotatecount 30, logstart 1, i 5), 
+renaming /var/log/nginx/error.log.4.gz to /var/log/nginx/error.log.5.gz (rotatecount 30, logstart 1, i 4), 
+renaming /var/log/nginx/error.log.3.gz to /var/log/nginx/error.log.4.gz (rotatecount 30, logstart 1, i 3), 
+renaming /var/log/nginx/error.log.2.gz to /var/log/nginx/error.log.3.gz (rotatecount 30, logstart 1, i 2), 
+renaming /var/log/nginx/error.log.1.gz to /var/log/nginx/error.log.2.gz (rotatecount 30, logstart 1, i 1), 
+log /var/log/nginx/error.log.31.gz doesn't exist -- won't try to dispose of it
+renaming /var/log/nginx/access.log to /var/log/nginx/access.log.1
+creating new /var/log/nginx/access.log mode = 0640 uid = 33 gid = 4
+renaming /var/log/nginx/error.log to /var/log/nginx/error.log.1
+creating new /var/log/nginx/error.log mode = 0640 uid = 33 gid = 4
+running postrotate script
+running script with args /var/log/nginx/*.log : "
+        /usr/bin/systemctl reload nginx >/dev/null 2>&1 || true
+"

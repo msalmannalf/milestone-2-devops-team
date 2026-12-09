@@ -1,12 +1,13 @@
-2026-12-08T22:11:47+07:00
- Static hostname: DESKTOP-9FMA5TO
+2026-12-09T08:09:55+07:00
+ Static hostname: msalmann
        Icon name: computer-container
          Chassis: container ☐
-      Machine ID: e8f35ca33f4141dba7990c33a58c7e54
-         Boot ID: c5daa24776514a759abe32f2d66002d3
+      Machine ID: f44ea0087df24a8bb8aa619611429a2a
+         Boot ID: d8a7ecda536441e999f95521860f786b
   Virtualization: wsl
-Operating System: Ubuntu 26.04 LTS
+Operating System: Ubuntu 24.04.5 LTS
           Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
     Architecture: x86-64
+Linux msalmann 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
 lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
-eth0             UP             192.168.110.173/20 fe80::215:5dff:fe4c:9e99/64 
+eth0             UP             172.30.224.216/20 fe80::215:5dff:fe8f:1887/64 

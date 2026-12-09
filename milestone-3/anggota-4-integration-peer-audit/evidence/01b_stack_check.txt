@@ -1,0 +1,20 @@
+active
+active
+active
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 09 Dec 2026 01:09:03 GMT
+Content-Type: application/json
+Content-Length: 16
+Connection: keep-alive
+
+{"status": "ok"}HTTP/1.1 501 Unsupported method ('HEAD')
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 09 Dec 2026 01:09:03 GMT
+Content-Type: text/html;charset=utf-8
+Content-Length: 357
+Connection: keep-alive
+
+LISTEN 0      5           127.0.0.1:8000      0.0.0.0:*    users:(("python3",pid=4591,fd=4))                                                                                                                                                                                                                                                                                              
+LISTEN 0      80          127.0.0.1:3306      0.0.0.0:*    users:(("mariadbd",pid=4450,fd=24))                                                                                                                                                                                                                                                                                            
+LISTEN 0      511           0.0.0.0:80        0.0.0.0:*    users:(("nginx",pid=4727,fd=5),("nginx",pid=4726,fd=5),("nginx",pid=4725,fd=5),("nginx",pid=4724,fd=5),("nginx",pid=4723,fd=5),("nginx",pid=4722,fd=5),("nginx",pid=4721,fd=5),("nginx",pid=4720,fd=5),("nginx",pid=4719,fd=5),("nginx",pid=4718,fd=5),("nginx",pid=4717,fd=5),("nginx",pid=4715,fd=5),("nginx",pid=3883,fd=5))
