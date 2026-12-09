@@ -14,8 +14,16 @@ if [ -f .env ]; then
   source .env
   set +a
 else
-echo "[ERROR] File .env tidak ditemukan! Salin dari env.example." >&2
-  exit 1
+ if [ -f .env.example ]; then TEMPLATE=.env.example
+  elif [ -f env.example ]; then TEMPLATE=env.example
+  else echo "[ERROR] Template .env.example tidak ditemukan." >&2; exit 1; fi
+  warn ".env tidak ditemukan; dibuat otomatis dari ${TEMPLATE} dengan DB_PASS acak."
+  GEN_PASS="$(openssl rand -hex 16 2>/dev/null || python3 -c 'import secrets; print(secrets.token_hex(16))')"
+  sed "s/^DB_PASS=.*/DB_PASS=${GEN_PASS}/" "${TEMPLATE}" > .env
+  chmod 600 .env
+  set -a
+  source .env
+  set +a
 fi
 : "${DB_NAME:?Variabel DB_NAME wajib didefinisikan!}"
 : "${DB_USER:?Variabel DB_USER wajib didefinisikan!}"

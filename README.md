@@ -51,16 +51,17 @@ sudo bash deploy.sh
 ```text
 ## Quick Start
 git clone https://github.com/msalmannalf/milestone-2-devops-team.git
-cp env.example .env
+cp .env.example .env
 nano .env                 # isi DB_PASS
 sudo ./deploy.sh          # aman dijalankan berulang
 ./tests/health_check.sh
+'''
 
 ## Struktur Repository
 project-root/
 ├── README.md
 ├── deploy.sh                 # Master idempotent installer
-├── env.example
+├── .env.example
 ├── app/app.py                # Backend minimal
 ├── systemd/webapp.service    # Custom unit + sandboxing
 ├── configs/
@@ -75,4 +76,3 @@ project-root/
 │   ├── 05_deploy_app.sh
 │   └── 06_configure_nginx.sh
 └── tests/health_check.sh
-'''

@@ -10,7 +10,7 @@ WorkingDirectory=/var/www/webapp
 Environment=APP_PORT=8000
 ExecStart=/usr/bin/python3 /var/www/webapp/app.py
 Restart=always
-RestartSec=5s
+RestartSec=1
 
 # Security hardening & sandboxing
 ProtectSystem=strict
