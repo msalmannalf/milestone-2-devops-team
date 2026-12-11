@@ -1,0 +1,10 @@
+[PASS] webapp.service aktif
+[PASS] nginx aktif
+[PASS] mariadb aktif
+[PASS] webapp.service enabled
+[PASS] App berjalan sebagai webapp
+[PASS] HTTP 200 via nginx (port 80)
+[PASS] Backend 8000 hanya loopback
+[PASS] DB 3306 tidak terekspos publik
+----
+Hasil: 8 lulus, 0 gagal
