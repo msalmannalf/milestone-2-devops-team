@@ -1,4 +1,4 @@
-
+#!/usr/bin/env bash
 #!/usr/bin/env bash
 # Deployment satu perintah (non-interaktif): sudo ./scripts/deploy_all.sh --env=production
 set -Eeuo pipefail
